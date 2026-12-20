@@ -1,46 +1,41 @@
-> ![Image](https://github.com/user-attachments/assets/ad9fc884-5f47-454d-8ce6-93909607f4f8)
+> ![Image](https://github.com/user-attachments/assets/ab799adf-a64c-485b-af00-3c64b2e693e9)
 
 > [!NOTE]
 > ```
-> Advanced audio tuner for superior sound experience
+> Audio tuner for a smoother and cleaner sound experience.
 > ```
 
 > [!IMPORTANT]
 > Features ✨:
-> 1. Supports sample rates up to 96kHz and 24-bit bit depth.
-> 2. Enable high quality audio mode.
-> 3. Premium sound effects support.
-> 4. Surround sound and virtualizer experience.
-> 5. Clear the secure volume restriction (safe media volume).
-> 6. 40 volume steps for more precise control.
-> 7. Increase speaker volume.
-> 8. Audio optimization for headsets.
-> 9. Reduce audio delay for gaming.
-> 10. Better audio buffer management.
-> 11. Audio offloading for efficiency.
-> 12. Multi-channel audio support (5.1).
-> 13. Audio enhancement for video.
-> 14. Optimization for external DAC.
-> 15. Improved Bluetooth audio quality.
-> 16. ALAC, APE, and various audio formats.
-> 17. And many other features.
+> 1. Smooth playback with no pause between tracks.
+> 2. Lower audio delay for games and music apps.
+> 3. Higher headphone volume by clearing the safe media volume restriction.
+> 4. Richer bass, on devices that support it.
+> 5. Clearer voice and video recording with noise suppression, plus audio zoom on devices that support it.
+> 6. Record and play at the same time, or record from several apps at once.
+> 7. Better power efficiency through audio offloading and deep buffer playback.
+> 8. Richer and more balanced sound on devices with the Lunaris Dolby app, with ready-made bass presets.
+> 9. Better audio over HDMI and DisplayPort.
+> 10. Wider support for lossless audio formats and clearer calls.
+> 11. Only audio settings are touched, and everything is logged.
+> 12. Fully reversible: original values are restored on uninstall.
 
 > [!TIP]
-> 1. Supports `Magisk` `APatch` `SukiSU` `KernelSU` and `other variants`.
-> 2. Minimum Android `10 sdk 29`.
+> 1. Supports `APatch` `KernelSU` `Magisk` and their forks.
+> 2. Minimum Android `10 SDK 29`.
 
 > [!WARNING]
 > Disclaimers 🛡️:
-> - This module is provided as is, without warranty of any kind. Any risks of use are entirely your responsibility. It is recommended to back up important data and configuration before installation. This module was developed in good faith to provide benefits, but the author is not responsible for any damage or problems that may occur as a result of its use.
+> - Use at your own risk. No guarantees are made regarding stability, compatibility, or safety. Always back up your data before installing anything.
+> - These works are tested on specific devices only. Behavior on other devices may vary significantly.
+> - The author reserves the right to discontinue, modify, or remove any module or plugin at any time without prior notice.
 
 > [!CAUTION]
 > Warning ☢️:
-> 1. Use of this module is the sole responsibility of the user. The developer is not responsible for any damage or malfunctions that may occur as a result of the installation or use of this module.
-> 2. This module can modify certain parts of the system. Under certain conditions or configurations, misuse may cause problems such as bootloops or system instability.
-> 3. Before proceeding with the installation, make sure you have access to a recovery mode such as TWRP or ADB as a safety measure in case something goes wrong.
-> 4. This module alters sensitive system parameters, including audio. Values and effects may vary by device. Misuse may damage your system. Use at your own risk.
-
-> Download 📦:        
-> - [Download now Sound Unleashed.](https://shrinkme.click/RBmH5NMj)
-> - [For Magisk Modules or other Plugins, please visit here.](https://t.me/Demoniica)
-----
+> 1. The developer takes no responsibility for any damage, data loss, or device malfunction caused by the use of these works.
+> 2. System modifications can be unpredictable. What works on one device may break another.
+> 3. Always have a recovery solution ready — TWRP, ADB, or fastboot — before proceeding.
+> 4. If you do not fully understand what a modification does, do not apply it.
+> 5. Redistribution, modification, or repackaging of these works without explicit permission from the author is strictly prohibited.
+> 6. Rooted devices with custom ROM may behave differently. Proceed with extra caution.
+> 7. Any modification applied to the system is your decision. Think before you act.
